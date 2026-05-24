@@ -1,0 +1,44 @@
+{
+  "doctype": "DocType",
+  "name": "Cost Center",
+  "module": "Accounting",
+  "custom": 0,
+  "istable": 0,
+  "is_tree": 1,
+  "fields": [
+    {
+      "fieldname": "cost_center_name",
+      "label": "Cost Center Name",
+      "fieldtype": "Data",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "parent_cost_center",
+      "label": "Parent Cost Center",
+      "fieldtype": "Link",
+      "options": "Cost Center"
+    },
+    {
+      "fieldname": "is_group",
+      "label": "Is Group",
+      "fieldtype": "Check",
+      "default": 0
+    },
+    {
+      "fieldname": "company",
+      "label": "Company",
+      "fieldtype": "Link",
+      "options": "Company"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "ksa-zatca",
+  "standard": "KSA",
+  "variant": "ZATCA",
+  "version": "2026.1",
+  "accounts": [
+    {"account_name": "Cash", "account_number": "1000", "root_type": "Asset", "account_type": "Cash", "is_group": 0},
+    {"account_name": "Bank", "account_number": "1100", "root_type": "Asset", "account_type": "Bank", "is_group": 0},
+    {"account_name": "Accounts Receivable", "account_number": "1200", "root_type": "Asset", "account_type": "Receivable", "is_group": 0},
+
+    {"account_name": "Accounts Payable", "account_number": "2000", "root_type": "Liability", "account_type": "Payable", "is_group": 0},
+    {"account_name": "VAT Payable", "account_number": "2100", "root_type": "Liability", "account_type": "Tax", "is_group": 0},
+
+    {"account_name": "Owner Equity", "account_number": "3000", "root_type": "Equity", "account_type": "Equity", "is_group": 0},
+
+    {"account_name": "Sales", "account_number": "4000", "root_type": "Income", "account_type": "Income Account", "is_group": 0},
+
+    {"account_name": "Cost of Goods Sold", "account_number": "5000", "root_type": "Expense", "account_type": "Expense Account", "is_group": 0},
+    {"account_name": "General Expenses", "account_number": "6000", "root_type": "Expense", "account_type": "Expense Account", "is_group": 0}
+  ]
+}

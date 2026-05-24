@@ -1,0 +1,9 @@
+[
+  {"id": "ifrs-default", "standard": "IFRS", "variant": "Default", "version": "2026.1"},
+  {"id": "us-gaap-default", "standard": "US-GAAP", "variant": "Default", "version": "2026.1"},
+  {"id": "uk-default", "standard": "UK", "variant": "Default", "version": "2026.1"},
+  {"id": "skr03-default", "standard": "SKR03", "variant": "Default", "version": "2026.1"},
+  {"id": "pcg-default", "standard": "PCG", "variant": "Default", "version": "2026.1"},
+  {"id": "ksa-zatca", "standard": "KSA", "variant": "ZATCA", "version": "2026.1"},
+  {"id": "ngo-default", "standard": "NGO", "variant": "Default", "version": "2026.1"}
+]
